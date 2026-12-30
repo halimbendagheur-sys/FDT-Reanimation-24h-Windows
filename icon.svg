@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <rect x="34" y="34" width="444" height="444" rx="72" fill="none" stroke="#334155" stroke-width="6"/>
+  <!-- Medical Cross -->
+  <rect x="218" y="96" width="76" height="196" rx="18" fill="#0ea5e9"/>
+  <rect x="158" y="156" width="196" height="76" rx="18" fill="#0ea5e9"/>
+  <!-- Monitor Base Panel -->
+  <rect x="86" y="318" width="340" height="92" rx="20" fill="#0b1220" stroke="#334155" stroke-width="4"/>
+  <!-- ECG Pulse Line -->
+  <path d="M108 368 L172 368 L196 336 L224 398 L254 328 L280 388 L302 368 L404 368"
+        fill="none" stroke="url(#accent)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Subtle Corner Status Dots -->
+  <circle cx="404" cy="112" r="14" fill="#10b981"/>
+</svg>
