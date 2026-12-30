@@ -1,0 +1,16 @@
+{
+  "name": "fdt-reanimation-windows",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Fiche de Traitement & Surveillance 24h — Réanimation / Soins Intensifs (Windows 10/11)",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build": "echo Application pre-compilee dans dist/",
+    "build:exe": "electron-builder --win nsis portable --config electron-builder.json"
+  },
+  "devDependencies": {
+    "electron": "^35.7.5",
+    "electron-builder": "^26.18.0"
+  }
+}

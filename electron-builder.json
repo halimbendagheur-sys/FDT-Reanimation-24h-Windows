@@ -1,0 +1,41 @@
+{
+  "appId": "com.medclinic.fdt.reanimation",
+  "productName": "FDT Reanimation 24h",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "public/icon.ico",
+    "package.json"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "public/icon.ico",
+    "artifactName": "FDT-Reanimation-24h-${version}-${arch}.${ext}"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "FDT Réanimation 24h",
+    "uninstallDisplayName": "FDT Réanimation 24h — Soins Intensifs",
+    "installerIcon": "public/icon.ico",
+    "uninstallerIcon": "public/icon.ico"
+  },
+  "portable": {
+    "artifactName": "FDT-Reanimation-24h-Portable-${version}.exe"
+  }
+}
